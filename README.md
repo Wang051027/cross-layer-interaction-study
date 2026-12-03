@@ -2,6 +2,19 @@
 
 在残差卷积网络中，同时改变三个通道组会产生多大的三阶响应？实验追踪这部分响应经过的 ReLU 开关，并测量它对两种形状得分差的影响。
 
+12 月 4 日的收尾实验用七个已知状态预测三组全选时的末层通道方向，并提前估计上游阻断与中继恢复会让整网得分移动多少。模型 291 的 17、27 号通道在给定真实上游八状态时判对 70/72 条，换成七态预测的上游后判对 **48/72** 条。另外五个模型在全强度下的平均方向均衡准确率为 **64.96%**，同预算固定末层开关为 **64.03%**。上游阻断、中继恢复的整网三阶变化相对误差分别为 **0.503、0.529**，各有 **4/5** 模型优于零变化和开发均值。逐个剔除六个大小与角度条件，得分变化的两项判据均保留，方向判据保留两次。[实验报告](reproduction/final/reports/dSprites_七状态预测末层通道与整网干预_2026-12-04.md) · [逐例预测与实测](reproduction/final/runs/dsprites_pair_forecast_20261204/case_scores.csv)
+
+## 复现七状态预测与六模型干预
+
+在 Python 3.12 环境从仓库根目录运行。程序按模型重选开发通道，先封存留出预测及空间坐标，再运行真实八状态，核对通道方向、单点与联合回放、整网得分和复核模型的判据。[完整复现说明](reproduction/final/experiments/pair_forecast_20261201/README.md)
+
+```bash
+python -m pip install -r reproduction/held_condition/requirements.txt
+python -B -X utf8 reproduction/final/experiments/pair_forecast_20261201/reproduce.py --device cpu
+```
+
+## 前期定位结果
+
 在 36 张 dSprites 图像和六个冻结模型上，用空组、单组和双组的七种状态提前预测三组共同替换时的响应。11 月 25 日，在留出的大小与角度条件上，两处下游 ReLU 翻转的 F1 为 **0.907 和 0.816**。同一个四通道中间预测，用固定梯度估计最终三阶输出时误差比为 **1.0031**，用预测开关为 **0.4355**，重算下游开关为 **0.4175**。
 
 将每层预选的 64 个位置锁回空组开关，三组端点的得分改变量 RMS 为 **4.187 logit**。在全部八个子集状态锁相同位置，三阶改变量 RMS 为 **0.661 logit**，阻断后六模型的三阶 RMS 平均剩余 **91.14%**。[完整实验报告](reproduction/final/reports/dSprites_三组通道的开关预测与八状态阻断_2026-11-25.md) · [逐模型结果](reproduction/final/runs/dsprites_gate_forecast_20261125/teacher_scores.csv)

@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "devices": [
+    {
+      "device": "cuda",
+      "selection": "ee982ee00d7e563f04a546318f906a95e8ae339acbca2422ef8a8f7b9d58b39a",
+      "prediction_seal": "38d686cdc6cea6bf16c28a5a43c7814b0cc4fb4bc0368fda6815f493f6b7bb92",
+      "measurement_seal": "11b064b8b31cf7cfee36134b9d12d4f044b6621eb2c7534afeb22d1f293c54c5"
+    },
+    {
+      "device": "cpu",
+      "selection": "ee982ee00d7e563f04a546318f906a95e8ae339acbca2422ef8a8f7b9d58b39a",
+      "prediction_seal": "ebaf2e0ef318f3076646cc49c2e1780bb11c8aa9e042f3eb9b696d91f1ab9773",
+      "measurement_seal": "4e2dae7a887fa86c6ea34715c88fa57e2e8b6bb70b2fdabfbeec185a464cbf49"
+    }
+  ],
+  "selection_identical": true,
+  "positions_and_bits_identical": true,
+  "raw_max_abs": {
+    "predictions": 1.3500311979441904e-13,
+    "measurements": 1.0302869668521453e-13
+  },
+  "tables": {
+    "development_rankings": {
+      "rows": 1440,
+      "max_abs": 2.220446049250313e-16
+    },
+    "development_cases": {
+      "rows": 864,
+      "max_abs": 4.263256414560601e-14
+    },
+    "directions": {
+      "rows": 288,
+      "max_abs": 0.0
+    },
+    "output_errors": {
+      "rows": 264,
+      "max_abs": 3.4638958368304884e-14
+    },
+    "interventions": {
+      "rows": 216,
+      "max_abs": 2.5522917113107724e-12
+    },
+    "restorations": {
+      "rows": 144,
+      "max_abs": 0.0
+    },
+    "gates": {
+      "rows": 72,
+      "max_abs": 0.0
+    },
+    "unlocked": {
+      "rows": 8,
+      "max_abs": 5.551115123125783e-15
+    },
+    "factor_cells": {
+      "rows": 144,
+      "max_abs": 6.711298183859071e-14
+    },
+    "model_scores": {
+      "rows": 252,
+      "max_abs": 2.1094237467877974e-14
+    },
+    "replication": {
+      "rows": 42,
+      "max_abs": 8.43769498715119e-15
+    },
+    "case_scores": {
+      "rows": 1728,
+      "max_abs": 1.2079226507921703e-13
+    },
+    "gate_coordinates": {
+      "rows": 10368,
+      "max_abs": 0.0
+    }
+  },
+  "maximum": 2.5522917113107724e-12,
+  "tolerance": 1e-08
+}

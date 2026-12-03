@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "six_model_original": 1728,
+    "291_original_H_HK": 864,
+    "291_eight_state_16": 576,
+    "291_unlocked": 144
+  },
+  "max_abs": {
+    "six_model_original": 1.0380585280245214e-14,
+    "291_original_H_HK": 1.404432126150823e-14,
+    "291_eight_state_16": 6.938893903907228e-16,
+    "291_unlocked": 0.0
+  }
+}

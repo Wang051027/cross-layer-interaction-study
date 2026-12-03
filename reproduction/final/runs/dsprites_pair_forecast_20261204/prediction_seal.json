@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-03T16:40:06.382814+00:00",
+  "device": "cuda",
+  "selection": "5c3f01d4cd771bb5035380d4f46b3ceb97ca513c1ca3d1328855f4c4487316e4",
+  "code": {
+    "DESIGN.md": "dc445fe48a6c3de48c20c28f9985d33ed8b9440b7c9a54b30730fa04ad361260",
+    "develop.py": "9a3009a40c8935c95fb090eb183351334976059ff2cc3097b98978975d18bcf2",
+    "held.py": "85e8025d460db71db7f8e13977da560e7656bfae2cb57f3872a0942eea77fd08",
+    "routes.py": "6ea403c64a556485160faa59426f926be020ed3e050316d0821ee09f867f9164"
+  },
+  "records": 1728,
+  "observed_source_masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "files": {
+    "predictions.npz": "84f9f79ab075d9cf833f1ddcc375a1ef61643a2edaaf2d01143cce52d9ddc2af"
+  }
+}

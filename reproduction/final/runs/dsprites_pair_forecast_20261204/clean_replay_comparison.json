@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "devices": [
+    {
+      "device": "cuda",
+      "selection": "ee982ee00d7e563f04a546318f906a95e8ae339acbca2422ef8a8f7b9d58b39a",
+      "prediction_seal": "38d686cdc6cea6bf16c28a5a43c7814b0cc4fb4bc0368fda6815f493f6b7bb92",
+      "measurement_seal": "11b064b8b31cf7cfee36134b9d12d4f044b6621eb2c7534afeb22d1f293c54c5"
+    },
+    {
+      "device": "cuda",
+      "selection": "ee982ee00d7e563f04a546318f906a95e8ae339acbca2422ef8a8f7b9d58b39a",
+      "prediction_seal": "b91fce6cb529bb0f466bdaafa0e1b207f5997942220adaea990de84b713dd1b6",
+      "measurement_seal": "f3345a49c9fcfc34f3b83fd1138e36f5817b8ac45520213ac7c6bb5d35c8fb1f"
+    }
+  ],
+  "selection_identical": true,
+  "positions_and_bits_identical": true,
+  "raw_max_abs": {
+    "predictions": 0.0,
+    "measurements": 0.0
+  },
+  "tables": {
+    "development_rankings": {
+      "rows": 1440,
+      "max_abs": 0.0
+    },
+    "development_cases": {
+      "rows": 864,
+      "max_abs": 0.0
+    },
+    "directions": {
+      "rows": 288,
+      "max_abs": 0.0
+    },
+    "output_errors": {
+      "rows": 264,
+      "max_abs": 0.0
+    },
+    "interventions": {
+      "rows": 216,
+      "max_abs": 0.0
+    },
+    "restorations": {
+      "rows": 144,
+      "max_abs": 0.0
+    },
+    "gates": {
+      "rows": 72,
+      "max_abs": 0.0
+    },
+    "unlocked": {
+      "rows": 8,
+      "max_abs": 0.0
+    },
+    "factor_cells": {
+      "rows": 144,
+      "max_abs": 0.0
+    },
+    "model_scores": {
+      "rows": 252,
+      "max_abs": 0.0
+    },
+    "replication": {
+      "rows": 42,
+      "max_abs": 0.0
+    },
+    "case_scores": {
+      "rows": 1728,
+      "max_abs": 0.0
+    },
+    "gate_coordinates": {
+      "rows": 10368,
+      "max_abs": 0.0
+    }
+  },
+  "maximum": 0.0,
+  "tolerance": 1e-08
+}

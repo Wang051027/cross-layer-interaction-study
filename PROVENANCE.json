@@ -1,5 +1,5 @@
 {
-  "version": "public-code-release-2026-11-26",
+  "version": "public-code-release-2026-12-04",
   "original_project": "cat_mt_followup",
   "source_files": [
     {
@@ -1492,6 +1492,69 @@
       "original_sha256": "e6a4c68913410c0e5cb1b0373fcc4f296efe65f63f2d0cd809f62d28d216ec22",
       "published_sha256": "e6a4c68913410c0e5cb1b0373fcc4f296efe65f63f2d0cd809f62d28d216ec22",
       "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/check_inputs.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/check_inputs.py",
+      "original_sha256": "eab253859b36c68e9ca1b327fe661aa0db2e31d80361b26b9bd1e6aa6769eb38",
+      "published_sha256": "eab253859b36c68e9ca1b327fe661aa0db2e31d80361b26b9bd1e6aa6769eb38",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/compare_results.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/compare_results.py",
+      "original_sha256": "c82785f9375fb0373cc8960f765fd502bb022a0ce3b41eb02fcad748663b44b5",
+      "published_sha256": "c82785f9375fb0373cc8960f765fd502bb022a0ce3b41eb02fcad748663b44b5",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/develop.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/develop.py",
+      "original_sha256": "9a3009a40c8935c95fb090eb183351334976059ff2cc3097b98978975d18bcf2",
+      "published_sha256": "9a3009a40c8935c95fb090eb183351334976059ff2cc3097b98978975d18bcf2",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/figure_results.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/figure_results.py",
+      "original_sha256": "91c4ddf7ae9b6b1f51f2f0703ca6d9d83819807db5286ef20a97ad7e45d0fef6",
+      "published_sha256": "91c4ddf7ae9b6b1f51f2f0703ca6d9d83819807db5286ef20a97ad7e45d0fef6",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/forecast_metrics.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/forecast_metrics.py",
+      "original_sha256": "47b30bbd7a99ee6823ce48ecacf4ac6c415d90909e2d8744d2307a712642e0e9",
+      "published_sha256": "47b30bbd7a99ee6823ce48ecacf4ac6c415d90909e2d8744d2307a712642e0e9",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/held.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/held.py",
+      "original_sha256": "85e8025d460db71db7f8e13977da560e7656bfae2cb57f3872a0942eea77fd08",
+      "published_sha256": "85e8025d460db71db7f8e13977da560e7656bfae2cb57f3872a0942eea77fd08",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/reproduce.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/reproduce.py",
+      "original_sha256": "968735bd5b1a922600d1026473c8b3038702d07145c7fde471ccbc9e5f8e2b15",
+      "published_sha256": "968735bd5b1a922600d1026473c8b3038702d07145c7fde471ccbc9e5f8e2b15",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/routes.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/routes.py",
+      "original_sha256": "6ea403c64a556485160faa59426f926be020ed3e050316d0821ee09f867f9164",
+      "published_sha256": "6ea403c64a556485160faa59426f926be020ed3e050316d0821ee09f867f9164",
+      "ast_identical_to_original": true
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/score_held.py",
+      "original_relative_path": "experiments/pair_forecast_20261201/score_held.py",
+      "original_sha256": "ad0e8a36cd3be944b84af142fb3f1ab9cb3f7769219d28ef7c40a193339d3ec1",
+      "published_sha256": "ad0e8a36cd3be944b84af142fb3f1ab9cb3f7769219d28ef7c40a193339d3ec1",
+      "ast_identical_to_original": true
     }
   ],
   "note": "SHA-256 hashes of the archived and published Python sources.",
@@ -1501,13 +1564,15 @@
       "dsprites_gate_forecast_20261125",
       "dsprites_remaining_routes_20261126",
       "dsprites_outside_channels_20261126",
-      "dsprites_pair_origins_20261126"
+      "dsprites_pair_origins_20261126",
+      "dsprites_pair_forecast_20261204"
     ],
     "source": "reproduction/final",
     "frozen_inputs": "reproduction/held_condition",
     "verified_replay": "reproduction/final/runs/dsprites_gate_forecast_20261125/replay_comparison.json",
     "remaining_routes_replay": "reproduction/final/runs/dsprites_remaining_routes_20261126/replay_comparison.json",
     "outside_channels_replay": "reproduction/final/runs/dsprites_outside_channels_20261126/replay_comparison.json",
-    "pair_origins_replay": "reproduction/final/runs/dsprites_pair_origins_20261126/replay_comparison.json"
+    "pair_origins_replay": "reproduction/final/runs/dsprites_pair_origins_20261126/replay_comparison.json",
+    "pair_forecast_replay": "reproduction/final/runs/dsprites_pair_forecast_20261204/replay_comparison.json"
   }
 }

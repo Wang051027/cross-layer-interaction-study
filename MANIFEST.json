@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "release_date": "2026-11-26",
-  "scope": "Research code, frozen dSprites inputs, gate forecasts, channel routing, upstream and single-site interventions, and full replay",
+  "release_date": "2026-12-04",
+  "scope": "Research code, frozen dSprites inputs, seven-state forecasts, channel routing, ReLU interventions and cross-model replication",
   "files": [
     {
       "path": ".gitattributes",
@@ -10,18 +10,18 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 1453,
-      "sha256": "14fb40c1afa31baf973656550f3618d5e0a00c2a163f2d0e23f411161b120173"
+      "bytes": 1600,
+      "sha256": "23eec6b513800e1580984b23fb989a3a77371ab12f4518976e5091a0a2cffe66"
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 82228,
-      "sha256": "2bd24a3c17b66d374b676b46b70d7a79151572554763c65c7cda5248877229b0"
+      "bytes": 86066,
+      "sha256": "8c1f3cf83c30b043754680d7fd735475dcc8984c9731a71931a687e3b325bd57"
     },
     {
       "path": "README.md",
-      "bytes": 15991,
-      "sha256": "91329cc27c68b7d58461aad45a52e09891b8bf4a7630c057991dfa65b7055339"
+      "bytes": 17452,
+      "sha256": "fa84cacb1943a6c12f5a885c9e6470b5931cf42b7a4c73a9887f150922cb17b0"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/REPRODUCTION.md",
-      "bytes": 6867,
-      "sha256": "dbf7242afec9dfc59e56061e4de3d9cd1b56660988ebff95a6484bd0a3b4cebf"
+      "bytes": 7207,
+      "sha256": "3e0da52ec7ae937d1dbfd22127552aae5b1d5c1379c8857b7c9dbbcd9baee8ab"
     },
     {
       "path": "docs/SCRIPT_INDEX.md",
@@ -239,6 +239,61 @@
       "sha256": "9535a3a29aa7568c6928dc463bb1b9012214c75a9c23d05f9f3d09b90aa96ada"
     },
     {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/DESIGN.md",
+      "bytes": 8523,
+      "sha256": "dc445fe48a6c3de48c20c28f9985d33ed8b9440b7c9a54b30730fa04ad361260"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/README.md",
+      "bytes": 4030,
+      "sha256": "8c91f06ab67452b82ea4b709d3db53c139e1753a029e096b4ba0176a31eb5a27"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/check_inputs.py",
+      "bytes": 6704,
+      "sha256": "eab253859b36c68e9ca1b327fe661aa0db2e31d80361b26b9bd1e6aa6769eb38"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/compare_results.py",
+      "bytes": 2956,
+      "sha256": "c82785f9375fb0373cc8960f765fd502bb022a0ce3b41eb02fcad748663b44b5"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/develop.py",
+      "bytes": 8239,
+      "sha256": "9a3009a40c8935c95fb090eb183351334976059ff2cc3097b98978975d18bcf2"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/figure_results.py",
+      "bytes": 2914,
+      "sha256": "91c4ddf7ae9b6b1f51f2f0703ca6d9d83819807db5286ef20a97ad7e45d0fef6"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/forecast_metrics.py",
+      "bytes": 4850,
+      "sha256": "47b30bbd7a99ee6823ce48ecacf4ac6c415d90909e2d8744d2307a712642e0e9"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/held.py",
+      "bytes": 9142,
+      "sha256": "85e8025d460db71db7f8e13977da560e7656bfae2cb57f3872a0942eea77fd08"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/reproduce.py",
+      "bytes": 1709,
+      "sha256": "968735bd5b1a922600d1026473c8b3038702d07145c7fde471ccbc9e5f8e2b15"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/routes.py",
+      "bytes": 5548,
+      "sha256": "6ea403c64a556485160faa59426f926be020ed3e050316d0821ee09f867f9164"
+    },
+    {
+      "path": "reproduction/final/experiments/pair_forecast_20261201/score_held.py",
+      "bytes": 12190,
+      "sha256": "ad0e8a36cd3be944b84af142fb3f1ab9cb3f7769219d28ef7c40a193339d3ec1"
+    },
+    {
       "path": "reproduction/final/experiments/pair_origins_20261126/COVERAGE.md",
       "bytes": 1317,
       "sha256": "8f3205c4c89d094b3ba03aef2409090e781d64157f84004bc5a886ae1c368430"
@@ -347,6 +402,11 @@
       "path": "reproduction/final/experiments/remaining_routes_20261126/verify.py",
       "bytes": 4579,
       "sha256": "adecdf0dc0b491c524694a82563b3e1d910e16c34574ba6d9d50107f5f302cfd"
+    },
+    {
+      "path": "reproduction/final/reports/dSprites_七状态预测末层通道与整网干预_2026-12-04.md",
+      "bytes": 10625,
+      "sha256": "1cd23a1fd7b914ae940313b291be1ad8236499582efc0e02c9e1e1eaee50faa0"
     },
     {
       "path": "reproduction/final/reports/dSprites_三组通道的开关预测与八状态阻断_2026-11-25.md",
@@ -672,6 +732,131 @@
       "path": "reproduction/final/runs/dsprites_outside_channels_20261126/summary.json",
       "bytes": 27278,
       "sha256": "43f3968c55b24ed64539aede398555201e3baf1ac1ac03f617f7ad2f6ba96f51"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/case_scores.csv",
+      "bytes": 1229224,
+      "sha256": "735e850963487123546f99df0bb0379387ee9b712d391c8e379cd8196bc7549c"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/clean_replay_comparison.json",
+      "bytes": 1764,
+      "sha256": "418507a633f7b55153296ab6dbea3607a5ab11a1a6fad3401c64621dfeb2c147"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/development_cases.csv",
+      "bytes": 124755,
+      "sha256": "8a6d2b782553a19ba53fbd74a28f5bc390bd0938a1d3c7070ad2dbfcb65efd34"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/development_rankings.csv",
+      "bytes": 98468,
+      "sha256": "744dc0eeb38670c89ea9ece54ecba40f1f10af4e534e196b334eea05d91891a4"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/directions.csv",
+      "bytes": 26040,
+      "sha256": "a0fd46eb1807759630b7a8fe3203bb62c3d4d9544e7b18b1015d4b9863f997c3"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/factor_cells.csv",
+      "bytes": 14775,
+      "sha256": "7c2ad6d17b6de69a658f51e8c45217ad1c24b3ab482e3cbca633d964a76728d0"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/gate_coordinates.csv",
+      "bytes": 877489,
+      "sha256": "d2cf444846c5cd57cd00121f22e5abf8409e20a604e78510295cb06e2e1c4760"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/gates.csv",
+      "bytes": 4839,
+      "sha256": "999ab74e96d3c56e9c3c7d92e79f09a5c4f004c9e6f472876e7ce4a6d18b6b1d"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/history_checks.json",
+      "bytes": 330,
+      "sha256": "04ebc0c3f697f41d4285548f79618522cd5527ea8672d4cf7f7b274f01c19ba1"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/interventions.csv",
+      "bytes": 56362,
+      "sha256": "b9b834034ec0e06bf563bc43f334b166e6978672c99b6515db6eea2818d93bb9"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/measurement_seal.json",
+      "bytes": 376,
+      "sha256": "11b064b8b31cf7cfee36134b9d12d4f044b6621eb2c7534afeb22d1f293c54c5"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/measurements.npz",
+      "bytes": 693612,
+      "sha256": "1e520f6522e16ea71bf396ce1d72ff945e4eedc0012b42fb946ec49d92b2e686"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/model_scores.csv",
+      "bytes": 19776,
+      "sha256": "00bfd79e9e6421edcd56053160abf18f2c458298e004c85414a35c8213cff81c"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/output_errors.csv",
+      "bytes": 50327,
+      "sha256": "96c11dabd843e8473c120945a9a0a638bf5235d0d74fe7a1f3fa19f5a0c42cc2"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/pair_forecast.png",
+      "bytes": 100903,
+      "sha256": "2db91c4c33bded6177ac1af90d3407701b0e75fabc765d66c153f82715ff5c0e"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/prediction_seal.json",
+      "bytes": 745,
+      "sha256": "38d686cdc6cea6bf16c28a5a43c7814b0cc4fb4bc0368fda6815f493f6b7bb92"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/predictions.npz",
+      "bytes": 700933,
+      "sha256": "84f9f79ab075d9cf833f1ddcc375a1ef61643a2edaaf2d01143cce52d9ddc2af"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/protocol.json",
+      "bytes": 3865,
+      "sha256": "922f92d7e3549a7b1879f539c1c93fd4d2f6e08ee5ea543414f42884d24671fe"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/replay_comparison.json",
+      "bytes": 1985,
+      "sha256": "2f4ab0002b61f1c63130106db92ff551f737e3322b9bd704d0f4a2286a1e27f0"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/replication.csv",
+      "bytes": 3060,
+      "sha256": "0c83c5460d19b219da840234772bc977ef7a9c3372e5a66dac8131cabd0c849b"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/restorations.csv",
+      "bytes": 7179,
+      "sha256": "16f7f6f13150b2de0a69ce78e3e3882fcbbe543353fa345e7d1b6936dc81c9ac"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/score_checks.json",
+      "bytes": 1455,
+      "sha256": "e61c97e10704428abc1ee8ce83f795052101d2ce49a81adac2e308b9c47acf4e"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/selection.json",
+      "bytes": 11240,
+      "sha256": "ee982ee00d7e563f04a546318f906a95e8ae339acbca2422ef8a8f7b9d58b39a"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/selection_seal.json",
+      "bytes": 441,
+      "sha256": "5c3f01d4cd771bb5035380d4f46b3ceb97ca513c1ca3d1328855f4c4487316e4"
+    },
+    {
+      "path": "reproduction/final/runs/dsprites_pair_forecast_20261204/unlocked.csv",
+      "bytes": 1506,
+      "sha256": "f6d64943ae2b8a97afeedd8e43b6fcd02ffdedf85782b246dde98a1a1c30bb80"
     },
     {
       "path": "reproduction/final/runs/dsprites_pair_origins_20261126/arm_scores.csv",

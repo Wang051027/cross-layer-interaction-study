@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "cases": 1728,
+  "coordinates": 10368,
+  "lower_seven_gate_bits_equal": true,
+  "low_order_max_abs": 1.0658141036401503e-14,
+  "measurement": "11b064b8b31cf7cfee36134b9d12d4f044b6621eb2c7534afeb22d1f293c54c5",
+  "code": {
+    "score_held.py": "ad0e8a36cd3be944b84af142fb3f1ab9cb3f7769219d28ef7c40a193339d3ec1",
+    "forecast_metrics.py": "47b30bbd7a99ee6823ce48ecacf4ac6c415d90909e2d8744d2307a712642e0e9"
+  },
+  "files": {
+    "directions.csv": "a0fd46eb1807759630b7a8fe3203bb62c3d4d9544e7b18b1015d4b9863f997c3",
+    "output_errors.csv": "96c11dabd843e8473c120945a9a0a638bf5235d0d74fe7a1f3fa19f5a0c42cc2",
+    "interventions.csv": "b9b834034ec0e06bf563bc43f334b166e6978672c99b6515db6eea2818d93bb9",
+    "restorations.csv": "16f7f6f13150b2de0a69ce78e3e3882fcbbe543353fa345e7d1b6936dc81c9ac",
+    "gates.csv": "999ab74e96d3c56e9c3c7d92e79f09a5c4f004c9e6f472876e7ce4a6d18b6b1d",
+    "unlocked.csv": "f6d64943ae2b8a97afeedd8e43b6fcd02ffdedf85782b246dde98a1a1c30bb80",
+    "factor_cells.csv": "7c2ad6d17b6de69a658f51e8c45217ad1c24b3ab482e3cbca633d964a76728d0",
+    "model_scores.csv": "00bfd79e9e6421edcd56053160abf18f2c458298e004c85414a35c8213cff81c",
+    "replication.csv": "0c83c5460d19b219da840234772bc977ef7a9c3372e5a66dac8131cabd0c849b",
+    "case_scores.csv": "735e850963487123546f99df0bb0379387ee9b712d391c8e379cd8196bc7549c",
+    "gate_coordinates.csv": "d2cf444846c5cd57cd00121f22e5abf8409e20a604e78510295cb06e2e1c4760"
+  }
+}

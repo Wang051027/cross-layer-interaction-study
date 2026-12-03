@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-03T16:41:29.825207+00:00",
+  "device": "cuda",
+  "predictions": "38d686cdc6cea6bf16c28a5a43c7814b0cc4fb4bc0368fda6815f493f6b7bb92",
+  "records": 1728,
+  "files": {
+    "measurements.npz": "1e520f6522e16ea71bf396ce1d72ff945e4eedc0012b42fb946ec49d92b2e686",
+    "history_checks.json": "04ebc0c3f697f41d4285548f79618522cd5527ea8672d4cf7f7b274f01c19ba1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-03T16:38:37.054456+00:00",
+  "files": {
+    "protocol.json": "922f92d7e3549a7b1879f539c1c93fd4d2f6e08ee5ea543414f42884d24671fe",
+    "selection.json": "ee982ee00d7e563f04a546318f906a95e8ae339acbca2422ef8a8f7b9d58b39a",
+    "development_rankings.csv": "744dc0eeb38670c89ea9ece54ecba40f1f10af4e534e196b334eea05d91891a4",
+    "development_cases.csv": "8a6d2b782553a19ba53fbd74a28f5bc390bd0938a1d3c7070ad2dbfcb65efd34"
+  }
+}

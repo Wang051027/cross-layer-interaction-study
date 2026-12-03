@@ -53,3 +53,5 @@ Thumbs.db
 !reproduction/final/runs/dsprites_remaining_routes_20261126/channels.npz
 !reproduction/final/runs/dsprites_outside_channels_20261126/model_*.npz
 !reproduction/final/runs/dsprites_pair_origins_20261126/responses.npz
+!reproduction/final/runs/dsprites_pair_forecast_20261204/predictions.npz
+!reproduction/final/runs/dsprites_pair_forecast_20261204/measurements.npz
