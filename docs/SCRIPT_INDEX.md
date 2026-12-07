@@ -1,6 +1,21 @@
 # 全部研究源码索引
 
-原项目 169 个研究脚本与 9 个历史依赖，共 178 个。根目录另有发布专用示例和核验入口。
+## 11 月 10 日至 12 月 4 日的六组实验
+
+这六个目录共有 44 个研究脚本。阅读最终实验时可从 `develop.py` 的通道选择、`held.py` 的预测与实测、`routes.py` 的干预读出开始。[计算过程](CODE_GUIDE.md) · [按研究问题查结果](../reproduction/README.md)
+
+| 实验 | 源文件 |
+| --- | --- |
+| [12 月 4 日 · 七状态预测与六模型复核](../reproduction/final/experiments/pair_forecast_20261201) | [develop.py](../reproduction/final/experiments/pair_forecast_20261201/develop.py) · [held.py](../reproduction/final/experiments/pair_forecast_20261201/held.py) · [routes.py](../reproduction/final/experiments/pair_forecast_20261201/routes.py) · [forecast_metrics.py](../reproduction/final/experiments/pair_forecast_20261201/forecast_metrics.py) · [score_held.py](../reproduction/final/experiments/pair_forecast_20261201/score_held.py) · [check_inputs.py](../reproduction/final/experiments/pair_forecast_20261201/check_inputs.py) · [compare_results.py](../reproduction/final/experiments/pair_forecast_20261201/compare_results.py) · [figure_results.py](../reproduction/final/experiments/pair_forecast_20261201/figure_results.py) · [reproduce.py](../reproduction/final/experiments/pair_forecast_20261201/reproduce.py) |
+| [11 月 26 日 · 模型 291 上游路径](../reproduction/final/experiments/pair_origins_20261126) | [select_paths.py](../reproduction/final/experiments/pair_origins_20261126/select_paths.py) · [mechanism.py](../reproduction/final/experiments/pair_origins_20261126/mechanism.py) · [measure.py](../reproduction/final/experiments/pair_origins_20261126/measure.py) · [local_trace.py](../reproduction/final/experiments/pair_origins_20261126/local_trace.py) · [coverage.py](../reproduction/final/experiments/pair_origins_20261126/coverage.py) · [score.py](../reproduction/final/experiments/pair_origins_20261126/score.py) · [compare.py](../reproduction/final/experiments/pair_origins_20261126/compare.py) · [figure.py](../reproduction/final/experiments/pair_origins_20261126/figure.py) · [reproduce.py](../reproduction/final/experiments/pair_origins_20261126/reproduce.py) |
+| [11 月 26 日 · 末层组外的 28 个通道](../reproduction/final/experiments/outside_channels_20261126) | [run.py](../reproduction/final/experiments/outside_channels_20261126/run.py) · [interventions.py](../reproduction/final/experiments/outside_channels_20261126/interventions.py) · [score.py](../reproduction/final/experiments/outside_channels_20261126/score.py) · [verify_replay.py](../reproduction/final/experiments/outside_channels_20261126/verify_replay.py) · [figure.py](../reproduction/final/experiments/outside_channels_20261126/figure.py) · [reproduce.py](../reproduction/final/experiments/outside_channels_20261126/reproduce.py) |
+| [11 月 26 日 · 两处开关之后的通路](../reproduction/final/experiments/remaining_routes_20261126) | [experiment.py](../reproduction/final/experiments/remaining_routes_20261126/experiment.py) · [paths.py](../reproduction/final/experiments/remaining_routes_20261126/paths.py) · [summarize.py](../reproduction/final/experiments/remaining_routes_20261126/summarize.py) · [audit_links.py](../reproduction/final/experiments/remaining_routes_20261126/audit_links.py) · [verify.py](../reproduction/final/experiments/remaining_routes_20261126/verify.py) · [figure.py](../reproduction/final/experiments/remaining_routes_20261126/figure.py) · [reproduce.py](../reproduction/final/experiments/remaining_routes_20261126/reproduce.py) |
+| [11 月 25 日 · 开关预测与八状态阻断](../reproduction/final/experiments/gate_forecast_20261125) | [gates.py](../reproduction/final/experiments/gate_forecast_20261125/gates.py) · [run.py](../reproduction/final/experiments/gate_forecast_20261125/run.py) · [eight_corners.py](../reproduction/final/experiments/gate_forecast_20261125/eight_corners.py) · [analyze.py](../reproduction/final/experiments/gate_forecast_20261125/analyze.py) · [audit_predictions.py](../reproduction/final/experiments/gate_forecast_20261125/audit_predictions.py) · [verify_runs.py](../reproduction/final/experiments/gate_forecast_20261125/verify_runs.py) · [figure.py](../reproduction/final/experiments/gate_forecast_20261125/figure.py) · [reproduce.py](../reproduction/final/experiments/gate_forecast_20261125/reproduce.py) |
+| [11 月 10 日 · 中间层覆盖与下游门控](../reproduction/final/experiments/output_bottleneck_20261110) | [mechanism.py](../reproduction/final/experiments/output_bottleneck_20261110/mechanism.py) · [run_experiment.py](../reproduction/final/experiments/output_bottleneck_20261110/run_experiment.py) · [analyze.py](../reproduction/final/experiments/output_bottleneck_20261110/analyze.py) · [audit_gate_context.py](../reproduction/final/experiments/output_bottleneck_20261110/audit_gate_context.py) · [plot_results.py](../reproduction/final/experiments/output_bottleneck_20261110/plot_results.py) |
+
+## 9 月至 11 月 1 日的研究脚本
+
+下列 169 个脚本位于 `source/scripts/`。根目录另外提供两个缓存示例、两项核验入口和 11 月 1 日的复现脚本。[运行方法](REPRODUCTION.md)
 
 | 文件 | 用途 |
 |---|---|
@@ -173,6 +188,11 @@
 | [write_residual_report.py](../source/scripts/write_residual_report.py) | Presentation-only synthesis of the frozen study and separate affine audit. |
 | [write_scale_report.py](../source/scripts/write_scale_report.py) | Presentation-only Chinese report and project-status update. |
 | [write_structure_report.py](../source/scripts/write_structure_report.py) | Presentation-only report generator for the completed frozen controls. |
+
+## 9 个历史依赖
+
+| 文件 | 用途 |
+| --- | --- |
 | [upstream/CAT_MT_phase7_v0.7/code/acquire_fashion.py](../source/upstream/CAT_MT_phase7_v0.7/code/acquire_fashion.py) | Acquire official Fashion-MNIST binaries, verify published MD5 and local SHA-256. |
 | [upstream/CAT_MT_phase7_v0.7/code/analyze_and_verify.py](../source/upstream/CAT_MT_phase7_v0.7/code/analyze_and_verify.py) | 历史依赖模块 |
 | [upstream/CAT_MT_phase7_v0.7/code/context_module.py](../source/upstream/CAT_MT_phase7_v0.7/code/context_module.py) | Restricted background selection. Original weights are retained; train-only masks |

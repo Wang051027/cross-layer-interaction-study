@@ -1,33 +1,56 @@
-# 复现范围、数据依赖与已知问题
+# 实验复现
 
-## 可以直接运行
+## 准备环境
 
-在仓库根目录运行 `run_demo.py`、`run_dsprites_demo.py`、`check_repository.py` 和 `run_checks.py`。两个示例均从 `example/` 读取缓存响应。
+从 GitHub 克隆仓库，或解压下载的 ZIP。以下命令从含有 `README.md` 和 `check_repository.py` 的仓库根目录执行。
 
-`run_dsprites_demo.py` 取首个模型、主评价面板中每一类别的第一条记录，共三条。它以独立矩阵运算重算两种目标、44 种方案的逐图指标，并检查四阶段分解之和。
+```bash
+git clone https://github.com/Wang051027/cross-layer-interaction-study.git
+cd cross-layer-interaction-study
+```
 
-`run_checks.py` 覆盖已知加性／阈值／高阶例子、Walsh 与直接 Hadamard 运算、完美／无效／有害中介控制，以及三类 64×64 随机网络上的真实 `forward` 钩子核验。
-
-11 月 10 日和 25 日的 [开关预测与八状态阻断复现入口](../reproduction/final/experiments/gate_forecast_20261125/README.md) 连续运行两轮实验。
-
-11 月 26 日的[剩余传递路径复现入口](../reproduction/final/experiments/remaining_routes_20261126/README.md)从原权重、图像、拟合参数及已封存的 64 点名单重做通道筛选、支路干预、逐连接替换和跨设备数值比较。
-
-同日的[末层组外 28 通道复现入口](../reproduction/final/experiments/outside_channels_20261126/README.md)独立重选组外通道与增强、抵消候选对，并重算全部单通道、双通道及冻结集合的两个上游背景。
-
-模型 291 的[上游通道与 ReLU 干预](../reproduction/final/experiments/pair_origins_20261126/README.md)沿用原配对，重新定位两对末层通道的上游，复算单点与联合开关和整网得分。入口脚本核对冻结名单、原始响应数组和 19 张逐例或汇总表。
-
-12 月 4 日的七状态实验先用开发图像筛选各模型的上游通道，再分别启动留出预测和实测。逐例结果包括末层两通道、其余 30 个通道、整网得分和预选开关的单独与联合回放。[六模型七状态预测复现入口](../reproduction/final/experiments/pair_forecast_20261201/README.md)
-
-## 从空目录复跑 11 月 1 日三组规则实验
-
-在克隆或解压后的仓库根目录，使用 Python 3.12 虚拟环境。安装依赖后，实验本身可以离线运行：
+实验使用 Python 3.12。可在 Windows PowerShell 中用 `py -3.12 -m venv .venv` 建立环境，之后用 `.\.venv\Scripts\python.exe` 执行下文的 `python` 命令。Linux 和 macOS 对应的命令为 `python3.12 -m venv .venv`，解释器为 `.venv/bin/python`。
 
 ```bash
 python -m pip install -r reproduction/held_condition/requirements.txt
-python -B -X utf8 reproduce_latest.py
+python -B check_repository.py
 ```
 
-自动选择 CUDA 或 CPU。要指定设备，传 `--device cpu` 或 `--device cuda`。可以用 `--output` 提供一个尚未创建的输出目录。默认在 `local_output/` 中为每次复跑创建新目录，避免把旧缓存误作本次计算。
+安装后即可使用仓库中的六个冻结模型、输入图像和参考记录离线复现。文件校验核对发布清单的 SHA-256，并检查 Python 语法。[固定依赖版本](../reproduction/held_condition/requirements.txt) · [模型权重](../reproduction/held_condition/runs/dsprites_20260929) · [图像和配对](../reproduction/held_condition/runs/dsprites_shape_donor_20261010/panel)
+
+## 12 月 4 日 · 七状态预测与六模型干预
+
+```bash
+python -B -X utf8 reproduction/final/experiments/pair_forecast_20261201/reproduce.py --device cpu
+```
+
+入口先在开发配对选择通道，再依次封存预测、运行真实八状态、评分并核对参考结果。有兼容 GPU 时可用 `--device cuda`。默认每次在 `local_output/pair-forecast-*/` 生成新的运行目录。需要续跑时，用 `--out` 传入上次的输出目录。
+
+| 核对内容 | 本次输出目录中的文件 |
+| --- | --- |
+| 运行是否与参考结果一致 | `replay_comparison.json` 中的 `status` 为 `PASS`。名单、坐标和开关位图逐项匹配，浮点数使用报告中的容差。 |
+| 每个模型的预测表现 | `model_scores.csv` 给出逐模型判据，`replication.csv` 给出五模型汇总及六次逐条件剔除。 |
+| 某一条通道组合的预测与实测 | `case_scores.csv` 按模型、强度、配对、三组掩码和目标通道对记录得分。`gate_coordinates.csv` 给出开关坐标。 |
+| 原始响应与冻结顺序 | `predictions.npz`、`measurements.npz` 保存原始数组，`selection_seal.json`、`prediction_seal.json`、`measurement_seal.json` 记录各步文件指纹。 |
+
+[逐步实现与数组字段](../reproduction/final/experiments/pair_forecast_20261201/README.md) · [原始 CPU 与 CUDA 核对](../reproduction/final/runs/dsprites_pair_forecast_20261204/replay_comparison.json) · [独立检出复跑记录](../reproduction/final/runs/dsprites_pair_forecast_20261204/clean_replay_comparison.json)
+
+## 其他实验与示例
+
+11 月 10 日至 26 日各轮的复现入口与结果表可在[实验索引](../reproduction/README.md)按研究问题查找。开关预测入口会连续运行 11 月 10 日和 25 日两轮实验。
+
+- `python -B run_dsprites_demo.py` 从缓存响应重算三张 dSprites 图像的指标。`python -B run_demo.py` 对四张 Fashion-MNIST 图像比较单点和成对预测。两个示例的依赖均在 [requirements-demo.txt](../requirements-demo.txt)。
+- `python -B run_checks.py` 核对加性、阈值、高阶交互和中介控制的已知答案，并在固定随机网络上核对前向钩子与显式计算。[数值检查记录](../checks/numerical_controls.json)
+
+## 11 月 1 日 · 四通道规则判别
+
+根目录的 `reproduce_latest.py` 是 11 月 1 日实验的原始复现命令。使用同一 Python 3.12 环境运行。
+
+```bash
+python -B -X utf8 reproduce_latest.py --device cpu
+```
+
+可用 `--device cuda` 选择 GPU，省略设备参数时自动选择 CUDA 或 CPU。默认输出为 `local_output/held-condition-*/`。此版本用 `--output` 指定待创建的输出目录。[设计与四项主判据](RULE_DISCRIMINATION_20261101.md)
 
 1. 入口校验发布文件，将源码和输入复制到独立工作目录，核对原协议里的七份代码指纹和七个输入指纹。冻结版本存放在 [protocol_sources.zip](../reproduction/held_condition/protocol_sources.zip)。
 2. 从 `design.json` 开始，重新划分条件、拟合六组参数并封存，随后生成预测和阻断名单。

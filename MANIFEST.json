@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "release_date": "2026-12-04",
+  "release_date": "2026-12-07",
   "scope": "Research code, frozen dSprites inputs, seven-state forecasts, channel routing, ReLU interventions and cross-model replication",
   "files": [
     {
@@ -20,13 +20,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 17452,
-      "sha256": "fa84cacb1943a6c12f5a885c9e6470b5931cf42b7a4c73a9887f150922cb17b0"
+      "bytes": 4240,
+      "sha256": "7d8d5f37adca3ac31ffbf4a60e2cdbb829fe74d78698a07f9b39a654049c7baa"
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 1436,
-      "sha256": "a822f629c0bd688c23ecc7296a8f6c2975d9e96e0af2d4dce8e55a1b91d30979"
+      "bytes": 1598,
+      "sha256": "8bdcf2b08904a485f0706b2faceeb96858e1962e81de2ad3695b593f33b06f1f"
     },
     {
       "path": "check_repository.py",
@@ -60,23 +60,28 @@
     },
     {
       "path": "docs/CODE_GUIDE.md",
-      "bytes": 2515,
-      "sha256": "df5d1edd1077d647cfdcfd16aa326d432737fed91b0e2a85df9bd2347937742d"
+      "bytes": 4555,
+      "sha256": "4c89dc3c067694d6c9b3589f6ea14745bfacaf94df9ed5bc7a185d84356396b1"
     },
     {
       "path": "docs/LATEST_EXPERIMENT.md",
-      "bytes": 4116,
-      "sha256": "4aa84fcaa0bf74b2966105dae12fc2cda30d55b09b5bcf4b7ff9364e0000fa3e"
+      "bytes": 766,
+      "sha256": "71e5e12234d636829b0765dc1d5cb9c3f7976a9b78c6cacf0ec6343d280f0775"
     },
     {
       "path": "docs/REPRODUCTION.md",
-      "bytes": 7207,
-      "sha256": "3e0da52ec7ae937d1dbfd22127552aae5b1d5c1379c8857b7c9dbbcd9baee8ab"
+      "bytes": 8503,
+      "sha256": "88c176cdbfc60d634dce80d022616dba599be37cd42c75a9f77ebee6ed30f6b2"
+    },
+    {
+      "path": "docs/RULE_DISCRIMINATION_20261101.md",
+      "bytes": 4502,
+      "sha256": "2bdcfe7005d56dc1bd1080939c3a9caf8789dc0e629f702a3497366abf5e0f68"
     },
     {
       "path": "docs/SCRIPT_INDEX.md",
-      "bytes": 31618,
-      "sha256": "e8bbd77721d881f4a9a44465b06ae51b1bfd04bcf34ab4739435e3b2d0c30eb4"
+      "bytes": 36759,
+      "sha256": "d9f4fc7cd555a8174949f7e3f26238e2e4f7bada7d1b03dd9dfcd287ce673275"
     },
     {
       "path": "example/dsprites/provenance.json",
@@ -112,6 +117,11 @@
       "path": "reproduce_latest.py",
       "bytes": 8979,
       "sha256": "2ceebf396adf325b050e9f0670d349e3d82ede07464b8d38febaff91a4c540f7"
+    },
+    {
+      "path": "reproduction/README.md",
+      "bytes": 6650,
+      "sha256": "d365a8d9fcbb92ff06e5c5b47f96e6aaa1064d7adf380b2f40a1eb83602e9d8c"
     },
     {
       "path": "reproduction/final/experiments/gate_forecast_20261125/DESIGN.md",
@@ -1610,8 +1620,8 @@
     },
     {
       "path": "source/README.md",
-      "bytes": 732,
-      "sha256": "d731aa1185310c45d058d7d7f3baaeff09b0ae82f57c579498586ae85600185a"
+      "bytes": 922,
+      "sha256": "047736db0454199e846fc07959c9e55d43a95aeb6eba199d55fc6cb54bec2557"
     },
     {
       "path": "source/reports/adaptive_mediator_20260928.png",
@@ -2587,6 +2597,11 @@
       "path": "third_party/dsprites/README.upstream.md",
       "bytes": 3781,
       "sha256": "5e1b50ba6f0d06a1e4cddfe84fe06432f06a9316fcd24e2a1a607edf96e4b8f2"
+    },
+    {
+      "path": "third_party/dsprites/dsprites.gif",
+      "bytes": 64662,
+      "sha256": "88020a1b32065baa72533ba231ddf717309842062fd31c7e759eb6bbe6fde306"
     }
   ]
 }
